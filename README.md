@@ -1,6 +1,6 @@
 # 📡 Telecom Customer Churn Analysis
 
-## 👤 Prepared by: Rana Yasser
+## 👤 Prepared by: Rana Younis
 **Data Analyst | Ain Shams University Graduate**
 
 ---
